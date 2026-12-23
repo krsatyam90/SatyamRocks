@@ -1,5 +1,6 @@
 # SatyamRocks
 
-My space for self-study and practice.
+This is an early personal workspace. I keep my recent work in two places.
 
-For complete projects, [visit my portfolio](https://github.com/krsatyam90/product-portfolio). The [interactive studies](https://github.com/krsatyam90/product-portfolio#decision-labs) pair small experiments with the product decisions behind them.
+- [Product case studies](https://github.com/krsatyam90/product-portfolio) — experiments, decisions and the trade-offs behind them.
+- [Coding practice](https://github.com/krsatyam90/neetcode-submissions) — my solutions, including earlier attempts.
